@@ -6,6 +6,10 @@ font-family: "Noto Kufi Arabic", sans-serif;
 
 /* خلفية تدرج كحلي + أزرق فاتح */
 body {
+    /* نصوص خارج صندوق الشات */
+body {
+color: #ffffff;
+}
 margin: 0;
 padding: 0;
 min-height: 100vh;
